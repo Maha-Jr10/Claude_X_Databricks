@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "resources": [
+    {
+      "type": "job",
+      "name": "airport-medallion-pipeline",
+      "id": "295215475387255",
+      "created_at": "2026-05-18T14:07:42.557147+00:00",
+      "updated_at": "2026-05-18T14:07:42.557147+00:00"
+    },
+    {
+      "type": "job",
+      "name": "airport-medallion-extension",
+      "id": "983191135185021",
+      "created_at": "2026-05-18T14:45:36.747102+00:00",
+      "updated_at": "2026-05-18T14:45:36.747102+00:00"
+    },
+    {
+      "type": "dashboard",
+      "name": "Airport Analytics Dashboard",
+      "id": "01f152ca965f1294ae3a319333c1dcf7",
+      "created_at": "2026-05-18T15:02:28.063291+00:00",
+      "updated_at": "2026-05-18T15:02:28.063291+00:00",
+      "url": "https://dbc-264bc18d-40a0.cloud.databricks.com/sql/dashboardsv3/01f152ca965f1294ae3a319333c1dcf7"
+    }
+  ]
+}
