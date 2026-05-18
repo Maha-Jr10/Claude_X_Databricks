@@ -17,7 +17,7 @@ All code must be a Databricks notebook (not a .py file) that runs as a `notebook
 ### Data Sources (CSV from GitHub)
 Fetch these three URLs. Use any reliable method (e.g., `requests` + pandas + `spark.createDataFrame`). If one URL fails, log the error but continue processing the others.
 
-1. Airports: `https://raw.githubusercontent.com/Maha-Jr10/Claude_X_Databricks/refs/heads/main/airports.csv`
+1. Airports: `https://raw.githubusercontent.com/Maha-Jr10/Claude_X_Databricks/refs/heads/main/artifacts/data/airports.csv`
 2. Passengers: same repo `/passengers.csv`
 3. Bookings: same repo `/bookings.csv`
 
